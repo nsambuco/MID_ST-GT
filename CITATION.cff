@@ -1,0 +1,108 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the paper below."
+title: "MID_ST-GT: data and code for fMRI reward response classifies human participants into sign- and goal-trackers"
+abstract: >-
+  Clustering code, meta-analytically defined regions of interest, group-level
+  activation maps and per-figure source data accompanying the manuscript
+  "fMRI Reward Response Classifies Human Participants into Sign- and
+  Goal-Trackers and Is Associated with Response to Antipsychotics".
+type: dataset
+license: CC-BY-4.0
+repository-code: "https://github.com/nsambuco/MID_ST-GT"
+keywords:
+  - sign-tracking
+  - goal-tracking
+  - incentive salience
+  - monetary incentive delay
+  - fMRI
+  - reward
+  - antipsychotics
+authors:
+  - family-names: Sambuco
+    given-names: Nicola
+    email: nicolasambuco@gmail.com
+  - family-names: Lupo
+    given-names: Antonella
+  - family-names: Hawkins
+    given-names: Peter C. T.
+  - family-names: Selvaggi
+    given-names: Pierluigi
+  - family-names: Antonucci
+    given-names: Linda A.
+  - family-names: Bertolino
+    given-names: Alessandro
+  - family-names: Blasi
+    given-names: Giuseppe
+  - family-names: Di Palo
+    given-names: Pierluigi
+  - family-names: Grassi
+    given-names: Lucia
+  - family-names: Grasso
+    given-names: Domenico
+  - family-names: Homan
+    given-names: Philipp
+  - family-names: Leggio
+    given-names: Gian Marco
+  - family-names: Massari
+    given-names: Fabio
+  - family-names: Monteleone
+    given-names: Alessio Maria
+  - family-names: Osugo
+    given-names: Martin
+  - family-names: Passiatore
+    given-names: Roberta
+  - family-names: Raio
+    given-names: Alessandra
+  - family-names: Rampino
+    given-names: Antonio
+  - family-names: Banaschewski
+    given-names: Tobias
+  - family-names: Barker
+    given-names: Gareth J.
+  - family-names: Bokde
+    given-names: Arun L. W.
+  - family-names: Brühl
+    given-names: Rüdiger
+  - family-names: Desrivières
+    given-names: Sylvane
+  - family-names: Flor
+    given-names: Herta
+  - family-names: Garavan
+    given-names: Hugh
+  - family-names: Gowland
+    given-names: Penny
+  - family-names: Grigis
+    given-names: Antoine
+  - family-names: Heinz
+    given-names: Andreas
+  - family-names: Martinot
+    given-names: Jean-Luc
+  - family-names: Martinot
+    given-names: Marie-Laure Paillère
+  - family-names: Artiges
+    given-names: Eric
+  - family-names: Nees
+    given-names: Frauke
+  - family-names: Papadopoulos Orfanos
+    given-names: Dimitri
+  - family-names: Poustka
+    given-names: Luise
+  - family-names: Smolka
+    given-names: Michael N.
+  - family-names: Holz
+    given-names: Nathalie
+  - family-names: Vaidya
+    given-names: Nilakshi
+  - family-names: Walter
+    given-names: Henrik
+  - family-names: Whelan
+    given-names: Robert
+  - family-names: Schumann
+    given-names: Gunter
+  - name: "Apulian Network on Risk for Psychosis"
+  - family-names: Howes
+    given-names: Oliver D.
+  - family-names: Mehta
+    given-names: Mitul A.
+  - family-names: Pergola
+    given-names: Giulio

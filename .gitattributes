@@ -1,0 +1,5 @@
+*.nii    binary
+*.nii.gz binary
+*.xlsx   binary
+*.R      text eol=lf
+*.md     text eol=lf
