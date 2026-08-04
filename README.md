@@ -1,4 +1,4 @@
-# fMRI Reward Response Classifies Human Participants into Sign- and Goal-Trackers
+# Reproducible Human Reward Imaging Phenotypes Exhibit Differential Sensitivity to Dopamine D2 Receptor Antagonism
 
 Data and code accompanying:
 
